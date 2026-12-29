@@ -11,6 +11,7 @@ if (productionAudit) {
 }
 const { site } = await import('./site-config.mjs');
 const { pages, header, footer, esc } = await import('./templates.mjs');
+const { services } = await import('./content.mjs');
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const reportDir = path.join(root, '.build', ...(productionAudit ? ['production-audit'] : []));
@@ -42,7 +43,17 @@ const sameAs = [site.instagram, site.tiktok, site.facebook, site.yelp, site.goog
 const business = {
   '@type': 'HairSalon', '@id': businessId,
   name: site.name, url: absolute('/'), telephone: site.telephone, email: site.email,
-  description: 'Independent hair stylist in Las Vegas offering personalized haircuts, color, balayage, highlights, extensions and hair treatments. Appointments are arranged directly with Kyrin.',
+  description: `Independent hair stylist at ${site.address}, ${site.locality}, ${site.region} ${site.postalCode}, offering personalized haircuts, color, balayage, highlights, extensions and hair treatments. Appointments are arranged directly with Kyrin.`,
+  knowsAbout: ['Balayage','Hair color','Highlights','Haircuts and styling','Hair extensions','Hair treatments'],
+  // The menu as a catalog of services, without prices — none are published.
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog', name: `${site.name} services`,
+    itemListElement: services.map((s, i) => ({
+      position: i + 1,
+      '@type': 'Offer',
+      itemOffered: {'@type':'Service', name: s.name, url: absolute(`/services/${s.slug}`)},
+    })),
+  },
   image: [ogImage, absolute(site.portrait.src)],
   address: {'@type':'PostalAddress', streetAddress:site.address, addressLocality:site.locality, addressRegion:site.region, postalCode:site.postalCode, addressCountry:'US'},
   founder: {'@id':personId},
@@ -51,11 +62,15 @@ const business = {
   hasMap: site.maps,
   // No price is published anywhere on this site, so priceRange is deliberately
   // absent rather than a vague "$$" that is not backed by a real figure.
-  openingHoursSpecification: site.hours.map(block => ({
+};
+// Hours are published only once confirmed. An empty list means "by
+// appointment": the property is left out rather than emitted as [].
+if (site.hours.length) {
+  business.openingHoursSpecification = site.hours.map(block => ({
     '@type': 'OpeningHoursSpecification',
     dayOfWeek: block.days, opens: block.opens, closes: block.closes,
-  })),
-};
+  }));
+}
 if (site.latitude && site.longitude) {
   business.geo = {'@type':'GeoCoordinates', latitude:site.latitude, longitude:site.longitude};
 }
@@ -202,7 +217,7 @@ const aiAgents = ['GPTBot','OAI-SearchBot','ChatGPT-User','ClaudeBot','Claude-Us
 // it. Preview builds are kept out by the per-page noindex in head().
 await writeFile(path.join(out, 'robots.txt'),
   `User-agent: *\nAllow: /\n\n${aiAgents.map(agent => `User-agent: ${agent}\nAllow: /`).join('\n\n')}\n\nSitemap: ${absolute('/sitemap.xml')}\n`);
-const facts = `${site.name} is the independent hair stylist business of ${site.person} in ${site.locality}, ${site.region}.\nLocation: ${site.location}, ${site.address}, ${site.locality}, ${site.region} ${site.postalCode}.\nPhone and text: ${site.phone}.\nAvailability: ${site.availability}${site.acceptingNewClients ? ' Accepting new clients.' : ''}\n${[site.instagram && `Instagram: ${site.instagramHandle} (${site.instagram})`, site.tiktok && `TikTok: ${site.tiktokHandle} (${site.tiktok})`].filter(Boolean).map(line => `${line}\n`).join('')}Appointments are requests until Kyrin confirms a date and time. Pricing and service scope are discussed directly; no online payment is collected by this website.\n`;
+const facts = `${site.name} is the independent hair stylist business of ${site.person} in ${site.locality}, ${site.region}.\nLocation: ${site.address}, ${site.locality}, ${site.region} ${site.postalCode}.\nPhone and text: ${site.phone}.\nServices: ${services.map(s => s.name).join(', ')}.\nAreas served: ${site.areasServed.join(', ')}.\nAvailability: ${site.availability}${site.acceptingNewClients ? ' Accepting new clients.' : ''}\n${[site.instagram && `Instagram: ${site.instagramHandle} (${site.instagram})`, site.tiktok && `TikTok: ${site.tiktokHandle} (${site.tiktok})`].filter(Boolean).map(line => `${line}\n`).join('')}Appointments are requests until Kyrin confirms a date and time. Pricing and service scope are discussed directly; no online payment is collected by this website.\n`;
 await writeFile(path.join(out, 'llms.txt'), `# ${site.name}\n\n${facts}\n## Website pages\n\n${discoveryPages.map(page => `- [${page.title}](${absolute(page.path)}): ${page.description}`).join('\n')}\n\n## Full reference\n\n- [Full website reference](${absolute('/llms-full.txt')})\n`);
 await writeFile(path.join(out, 'llms-full.txt'), `# ${site.name}: website reference\n\n${facts}\n${discoveryPages.map(page => `## ${page.title}\n\nURL: ${absolute(page.path)}\n\n${plain(page.body)}\n`).join('\n')}`);
 const manifest = {origin,indexable:site.indexable,productionAudit,generatedAt:new Date().toISOString(),pages:pageList.map(page => ({path:page.path,file:outputFile(page.path),title:page.title,description:page.description,type:page.type,noindex:page.noindex === true,canonical:absolute(page.path)})),notFound:'404.html'};
