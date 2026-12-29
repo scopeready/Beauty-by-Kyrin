@@ -78,7 +78,7 @@ export const newGuides = [
       {
         heading: 'Booking a first appointment with Kyrin',
         paragraphs: [
-          'Beauty by Kyrin is an independent chair inside Venus Salon at 8665 W Flamingo Rd, Suite 128, near Flamingo and Durango in Spring Valley. Appointments are by arrangement rather than walk-in, and the easiest first step is a text to 702-533-8176 with a photo of your hair as it is now and a note on what you are hoping for.',
+          'Beauty by Kyrin is an independent hair stylist at 4005 S El Capitan Way, Suite 4, in southwest Las Vegas. Appointments are by arrangement rather than walk-in, and the easiest first step is a text to 702-533-8176 with a photo of your hair as it is now and a note on what you are hoping for.',
           'A first message does not commit you to anything. It starts the conversation about what your hair can do, what the appointment would involve and what it would cost, so you can decide with the full picture rather than halfway through the service. If you are coming from somewhere else, say so. It is a normal thing to do and it is genuinely useful context.'
         ]
       }
@@ -267,7 +267,7 @@ export const newGuides = [
         heading: 'What to mention at your appointment',
         paragraphs: [
           'Your environment should be part of the consultation, not an afterthought. Tell your stylist how often you swim, whether you are outdoors for work or exercise, whether your home has a softener or shower filter, how often and how hot you wash, and how much heat styling you do. Those answers change what tone is likely to hold and what upkeep the result will need.',
-          'Beauty by Kyrin works from Venus Salon at 8665 W Flamingo Rd, Suite 128, near Flamingo and Durango. To start, text 702-533-8176 with a daylight photo of your hair as it is now and a note on your routine, including the swimming and sun. Ask for a quote and ask what the care plan looks like for your specific color or extensions. Pricing is quoted after the plan is discussed, so the details are worth sending up front.'
+          'Beauty by Kyrin works from 4005 S El Capitan Way, Suite 4, Las Vegas. To start, text 702-533-8176 with a daylight photo of your hair as it is now and a note on your routine, including the swimming and sun. Ask for a quote and ask what the care plan looks like for your specific color or extensions. Pricing is quoted after the plan is discussed, so the details are worth sending up front.'
         ]
       }
     ],

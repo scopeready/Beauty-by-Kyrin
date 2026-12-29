@@ -17,24 +17,30 @@ export const site = {
   // Confirmed the owner accepts SMS at the number above.
   textOk: true,
 
-  // --- Location (confirmed) ------------------------------------------------
-  location: 'Inside Venus Salon',
-  salonName: 'Venus Salon',
-  address: '8665 W Flamingo Rd, Suite 128',
-  streetAddress: '8665 W Flamingo Rd',
-  suite: 'Suite 128',
+  // --- Location (confirmed by the owner, December 2026) --------------------
+  // Kyrin moved from Venus Salon (8665 W Flamingo Rd, Suite 128) to her own
+  // suite. `salonName` stays empty unless she confirms she works inside a named
+  // salon at the new address — the site must not name a business it has not
+  // been told about. Anything that says "Venus" is now wrong.
+  location: 'Beauty by Kyrin',
+  salonName: '',
+  address: '4005 S El Capitan Way, Suite 4',
+  streetAddress: '4005 S El Capitan Way',
+  suite: 'Suite 4',
   locality: 'Las Vegas',
   region: 'NV',
   postalCode: '89147',
-  crossStreets: 'near Flamingo Road and Durango Drive',
+  // Only the street is certain. Add the nearest cross street once Kyrin
+  // confirms it (and update the copy that says "on El Capitan Way").
+  crossStreets: 'on El Capitan Way in the southwest valley',
   // TODO(launch): read the exact pin from the Google Business Profile and set
   // these. Left empty on purpose — `geo` is omitted from JSON-LD until then,
   // because an invented coordinate is worse than an absent one.
   latitude: '',
   longitude: '',
-  maps: 'https://www.google.com/maps/search/?api=1&query=Venus+Salon+8665+W+Flamingo+Rd+Suite+128+Las+Vegas+NV+89147',
+  maps: 'https://www.google.com/maps/search/?api=1&query=4005+S+El+Capitan+Way+Suite+4+Las+Vegas+NV+89147',
 
-  // Areas genuinely reachable from the Flamingo Rd chair. Used by the service
+  // Areas genuinely reachable from the El Capitan Way suite. Used by the service
   // area page and by `areaServed`. Not a licence to build a page per suburb.
   areasServed: [
     'Las Vegas',
@@ -46,13 +52,12 @@ export const site = {
     'North Las Vegas',
   ],
 
-  // --- Hours (A12, confirmed) ---------------------------------------------
-  // Venus Salon's general hours. Kyrin books individually inside them, which is
-  // why every page also carries the `availability` sentence.
-  hours: [
-    { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '09:00', closes: '17:00' },
-  ],
-  hoursNote: 'Monday to Friday, 9:00am–5:00pm. Weekends by appointment.',
+  // --- Hours ----------------------------------------------------------------
+  // The old hours were Venus Salon's general hours and left with the move.
+  // Empty until Kyrin confirms her own: openingHoursSpecification is omitted
+  // from the schema and the copy says "by appointment". Fill both together.
+  hours: [],
+  hoursNote: '',
   availability: 'By appointment. Contact Kyrin for availability.',
   // Confirmed by the owner: Kyrin is accepting new clients.
   acceptingNewClients: true,
@@ -123,14 +128,14 @@ export const policies = {
 };
 
 export const generalFaqs = [
-  {q:'Where is Beauty by Kyrin?', a:'Beauty by Kyrin is inside Venus Salon at 8665 W Flamingo Rd, Suite 128, Las Vegas, NV 89147, near Flamingo Road and Durango Drive. Kyrin works by appointment from this location, and guests travel from across the Las Vegas valley including Spring Valley, Summerlin and Henderson. Use the directions link on the Visit page to plan your route.'},
+  {q:'Where is Beauty by Kyrin?', a:'Beauty by Kyrin is at 4005 S El Capitan Way, Suite 4, Las Vegas, NV 89147, in the southwest Las Vegas valley. Kyrin works by appointment from this suite, and guests travel from across the valley including Spring Valley, Summerlin, Enterprise and Henderson. Use the directions link on the Visit page to plan your route.'},
   {q:'How do I request an appointment?', a:'Send an appointment request through the consultation form on this website, call or text Kyrin directly at 702-533-8176, or send a message on Instagram to @BeautyByKyrin. Tell her the service you have in mind, what your hair is like now, and the days that suit you. Your appointment is confirmed only after Kyrin replies and you agree on a date and time together.'},
   {q:'What if I do not know which service to choose?', a:'Choose “Help me choose” on the appointment request form and describe what you would like to change in your own words. You do not need to know salon terminology such as balayage, foils or toner. Describing your current hair, the result you are picturing and your at-home routine is more than enough to start the conversation.'},
   {q:'How much will my appointment cost?', a:'Ask Kyrin for a personalized quote before your service is agreed. Hair pricing is not one flat number: your starting color, hair history, length and density, the result you want, and whether extension hair is needed all change the work involved. Discuss both the appointment and the ongoing upkeep so there are no surprises.'},
   {q:'What should I bring to a consultation?', a:'Bring two or three reference photos and be ready to say what you like about each one. Also bring your hair history: previous salon color, box color, lightening, keratin or perms, and any extensions. Photos show a direction, but your hair history determines what is actually achievable and how long it will take.'},
   {q:'Can a big color change happen in one appointment?', a:'Sometimes, but often not. A significant lightening or color correction may need more than one visit to reach the goal while keeping your hair in good condition. Your starting color, previous chemical services and hair condition decide what is realistic. A photograph is a useful direction, never a guarantee of an identical result.'},
   {q:'How long does a color appointment take?', a:'Plan for two to four hours for most color work, and longer for significant lightening, extensions or a color correction. A root touch-up and gloss sits at the shorter end; a full balayage with a toner and a cut sits at the longer end. Kyrin confirms the expected length when your appointment is arranged.'},
-  {q:'Are appointments available on weekends?', a:'Contact Kyrin for current availability and share the days that work for you. Venus Salon’s general hours are Monday to Friday, 9:00am to 5:00pm, with weekends by appointment. Kyrin’s individual schedule is arranged directly with each guest, so the salon’s posted hours do not necessarily reflect when she is taking appointments.'},
+  {q:'Are appointments available on weekends?', a:'Contact Kyrin for current availability and share the days that work for you, weekends included. Beauty by Kyrin is by appointment only, and Kyrin arranges her schedule directly with each guest.'},
   {q:'How do I change or cancel an appointment?', a:'Contact Kyrin directly at 702-533-8176 as soon as your plans change, so the time can be offered to someone else. Ask about the current rescheduling and cancellation terms when your appointment is arranged, as these are agreed with Kyrin directly rather than set by this website.'},
   {q:'Do you take walk-ins?', a:'No. Beauty by Kyrin is appointment-only, which is what makes a proper consultation possible before any color or cutting begins. Send a request through this website or text 702-533-8176 and Kyrin will find a time. Even a quick question about your hair is worth a message rather than a drive across town.'},
   {q:'Is Kyrin accepting new clients?', a:'Yes. Kyrin is currently accepting new clients for color, highlights, balayage, cuts, extensions and treatments. Start with the consultation form on this website, a call or text to 702-533-8176, or a message on Instagram to @BeautyByKyrin. Share what your hair is like now and what you would love to change, and Kyrin will follow up about timing and a quote.'},
@@ -146,6 +151,6 @@ export const portfolio = [
   {id:'blonde-highlights-waves',title:'A brighter frame.',label:'Blonde highlights',category:'highlights',src:'/assets/highlights-blonde-waves.webp',width:1200,height:1600,alt:'Smiling client with blonde highlights and face-framing waves',service:'color-and-highlights',note:'Blonde highlights shown from the front. Bring this photo if you want to discuss brightness around your face and the overall blonde tone.'},
   {id:'dimensional-blonde',title:'Light, with a little depth.',label:'Dimensional blonde',category:'color',src:'/assets/photo-02.webp',alt:'Long blonde hair with darker roots and softly blended highlights from Kyrin’s portfolio',width:900,height:1255,service:'balayage',note:'Soft blonde contrast with a deeper root. Bring this photo if you like brightness that still has dimension.'},
   {id:'brunette-dimension',title:'Brunette, but make it luminous.',label:'Brunette dimension',category:'color',src:'/assets/photo-04.webp',alt:'Long brunette hair with warm face-framing highlights from Kyrin’s portfolio',width:900,height:1200,service:'color-and-highlights',note:'Warm ribbons around the face bring contrast to a rich brunette base. Talk through how much brightness feels right for you.'},
-  {id:'brunette-balayage-waves',title:'Soft light, lived-in depth.',label:'Brunette balayage',category:'color highlights',src:'/assets/brunette-balayage-waves.webp',width:1200,height:1600,alt:'Side profile of long brunette hair with soft caramel balayage and loose waves, photographed at Venus Salon',service:'balayage',note:'Brunette balayage with caramel ribbons and a soft, grown-out root. Bring this photo if you want brightness that blends and stays easy between visits.'},
+  {id:'brunette-balayage-waves',title:'Soft light, lived-in depth.',label:'Brunette balayage',category:'color highlights',src:'/assets/brunette-balayage-waves.webp',width:1200,height:1600,alt:'Side profile of long brunette hair with soft caramel balayage and loose waves, photographed in Kyrin’s salon',service:'balayage',note:'Brunette balayage with caramel ribbons and a soft, grown-out root. Bring this photo if you want brightness that blends and stays easy between visits.'},
   {id:'soft-layers',title:'A shape that goes with you.',label:'Cut & color',category:'cuts',src:'/assets/photo-03.webp',alt:'Shoulder-length layered hair with highlights and a softly styled finish from Kyrin’s portfolio',width:900,height:1200,service:'haircuts-and-styling',note:'A shorter, layered silhouette with visible color dimension. Use it as a starting point for discussing length, movement, and styling.'},
 ];

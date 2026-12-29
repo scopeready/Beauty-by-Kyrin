@@ -1,7 +1,7 @@
 # Beauty by Kyrin
 
 The website for **Beauty by Kyrin** — Kyrin Weidauer, an independent hair stylist
-working inside Venus Salon in Las Vegas. Live at
+working from her own suite at 4005 S El Capitan Way, Las Vegas. Live at
 **https://www.beautybykyrin.com**.
 
 Its job is not to be a portfolio. It is to turn a Las Vegas searcher into an

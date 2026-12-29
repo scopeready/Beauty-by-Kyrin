@@ -1,5 +1,19 @@
 # Launch inputs still needed
 
+> **Update (Dec 2026) — Kyrin moved.** New address: **4005 S El Capitan Way,
+> Suite 4, Las Vegas, NV 89147.** Every Venus Salon / Flamingo Rd reference was
+> removed. Now needed from Kyrin, in this order:
+> 1. **Google Business Profile:** change the address (or create the profile) to
+>    the new suite, then put the profile URL in `googleBusinessProfileUrl` and
+>    the pin in `latitude`/`longitude`. Until the profile and the site agree,
+>    Google treats them as two different businesses.
+> 2. **Her own hours.** The old hours were Venus Salon's and were removed; the
+>    site says "by appointment" until `hours` is filled in.
+> 3. **Is the suite inside a named salon?** If so, set `salonName`.
+> 4. **Nearest cross street**, so the copy can say more than "on El Capitan Way".
+> 5. Update the address on Instagram, TikTok, Yelp, Facebook, Apple Maps and
+>    Bing Places, word for word as the site writes it.
+
 > **Update (Sept 2026) — answers received from Kyrin:**
 > Suite 128 confirmed · pricing stays unpublished (her choice) · no booking
 > platform: requests come via the consultation form, call/text, or Instagram DM ·
