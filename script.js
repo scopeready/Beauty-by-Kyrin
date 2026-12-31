@@ -79,11 +79,11 @@
   window.addEventListener('pageshow',e=>{if(e.persisted)stopFilm=setupFilm();});
 
   const choices={
-    brightness:{title:'Start with balayage or highlights.',text:'Softly blended brightness or more defined ribbons of light? Explore balayage, then talk with Kyrin about your starting color and upkeep.',slug:'balayage',label:'Explore balayage'},
-    color:{title:'Make color your starting point.',text:'Depth, tone, and placement can change the whole feeling of your hair. Bring a photo and talk through the options.',slug:'color-and-highlights',label:'Explore color & highlights'},
-    shape:{title:'A new shape can change everything.',text:'Talk about the length you want to keep, the movement you like, and how you actually style your hair.',slug:'haircuts-and-styling',label:'Explore cuts & styling'},
-    volume:{title:'Start with an extension conversation.',text:'Length and fullness need a personal plan. Discuss suitability, the hair match, the investment, and the upkeep before choosing a service.',slug:'hair-extensions',label:'Explore extensions'},
-    care:{title:'Give your hair some considered care.',text:'Tell Kyrin what you notice about your hair’s feel and finish. A conversation helps identify which treatment options may fit.',slug:'hair-treatments',label:'Explore treatments'}
+    brightness:{title:'Start with balayage or highlights.',text:'Balayage gives soft, blended brightness; foil highlights give more defined pieces. Your starting color and how often you want to come back decide which fits.',slug:'balayage',label:'Explore balayage'},
+    color:{title:'Start with color.',text:'All-over color, highlights or a mix of both. Bring a photo of your hair now and one of the color you want.',slug:'color-and-highlights',label:'Explore color & highlights'},
+    shape:{title:'Start with the cut.',text:'Tell Kyrin how much length you want to keep and how you style your hair on a normal day.',slug:'haircuts-and-styling',label:'Explore cuts & styling'},
+    volume:{title:'Start with an extensions consultation.',text:'Before choosing a method, Kyrin checks whether your hair can hold extensions, matches the color, and goes over the cost and the upkeep.',slug:'hair-extensions',label:'Explore extensions'},
+    care:{title:'Start with a treatment.',text:'Tell Kyrin what you have noticed: dryness, breakage, frizz or dull color. That decides which treatment to try.',slug:'hair-treatments',label:'Explore treatments'}
   };
   document.querySelector('[data-look-finder]')?.addEventListener('change',e=>{
     const choice=choices[e.target.value];if(!choice)return;

@@ -11,9 +11,9 @@ export const services = [
     shortName: 'Balayage',
     title: 'Balayage in Las Vegas | Beauty by Kyrin',
     description: 'Explore balayage in Las Vegas with Beauty by Kyrin. Plan soft dimension, face-framing brightness and a maintenance routine around your hair and lifestyle.',
-    kicker: 'Light, thoughtfully placed',
-    headline: 'A little light. A lot of dimension.',
-    lede: 'Balayage is a color placement technique used to create painted, graduated brightness. At Beauty by Kyrin in Las Vegas, the conversation starts with the effect you want: subtle dimension through brunette hair, lighter ends, brightness around your face, or a more noticeable change. Your starting color and color history matter as much as the inspiration photo. The aim is a plan that makes sense for your hair today and the upkeep you want tomorrow.',
+    kicker: 'Hand-painted brightness',
+    headline: 'What decides your balayage result.',
+    lede: 'Balayage is a highlighting technique where lightener is painted on by hand, so the brightness starts lower and blends into your root. At Beauty by Kyrin in Las Vegas, it can mean subtle dimension on brunette hair, lighter ends, brightness around your face or a bigger change. How much lift you get in one visit (lift means how many shades lighter the hair goes) depends on your starting color and past color more than on the inspiration photo. Because the root stays soft, balayage grows out without a hard line, but the tone still needs refreshing.',
     image: '/assets/photo-02.webp',
     alt: 'Long blonde hair with dimensional color and soft waves',
     bestFor: [
@@ -22,13 +22,13 @@ export const services = [
       'You want to discuss a softer grow-out, while still making room for tone refreshes, trims and home care.'
     ],
     notFor: [
-      'You need to cover grey consistently from the root — balayage deliberately leaves the root area alone, so a root-to-tip color or a root touch-up is the better fit.',
+      'You need to cover gray consistently from the root — balayage deliberately leaves the root area alone, so a root-to-tip color or a root touch-up is the better fit.',
       'You want an exact match to a filtered photo. Balayage is hand-painted, so it varies slightly across a head of hair. That is the point of it, and it is also why it will not be identical to a reference.',
-      'You want to go several levels lighter in one sitting from dark, previously-colored hair. That is color correction work, and it needs its own conversation first.',
+      'You want to go several shades lighter in one sitting from dark, previously-colored hair. That usually takes more than one appointment and needs a consultation first.',
     ],
     compare: {
           "heading": "Balayage or highlights?<br><em>They are not the same thing.</em>",
-          "intro": "This is the single most common mix-up in a color consultation. Both add brightness; they get there differently, and they grow out differently. Neither is better — one of them is better for what you want.",
+          "intro": "Both add brightness, but they are applied differently and grow out differently. Neither is better in general; the right one depends on the result you want.",
           "caption": "Balayage compared with traditional foil highlights",
           "columns": [
                 "",
@@ -86,7 +86,7 @@ export const services = [
       },
       {
         title: 'Choose your balance of light and depth',
-        body: 'Balayage can read understated or bold depending on placement and contrast. Discuss how you part your hair, whether you wear it straight or waved, and how much brightness you want visible when it is tied back. The service plan may include additional color work to support the overall result. The exact approach should follow the consultation, rather than a preset formula for every client.'
+        body: 'Balayage can read understated or bold depending on placement and contrast. Discuss how you part your hair, whether you wear it straight or waved, and how much brightness you want visible when it is tied back. The plan may include other color work to support the result. Kyrin settles the exact approach at the consultation.'
       },
       {
         title: 'Plan beyond the first appointment',
@@ -101,19 +101,19 @@ export const services = [
     faq: [
       {
         q: 'Is balayage only for blonde hair?',
-        a: 'No. Balayage can be a conversation about subtle brunette dimension as well as a brighter blonde effect. The amount of contrast and the achievable shade depend on your starting hair, previous color and the plan agreed during consultation.'
+        a: 'No. Balayage adds subtle dimension to brunette hair as well as brightness to blonde hair. How much contrast you can get depends on your starting color and past color.'
       },
       {
         q: 'Is balayage the same as highlights?',
-        a: 'Balayage is a highlighting technique, often associated with painted placement and graduated brightness. When people say traditional highlights, they often mean sections placed in foils. Either approach can create different effects, so describe the result you want as well as the technique you have in mind.'
+        a: 'Not quite. Balayage is a type of highlighting where lightener is painted on by hand; traditional highlights are woven sections wrapped in foil. Describe the result you want as well as the technique, since either can get there.'
       },
       {
         q: 'How often will my balayage need maintenance?',
-        a: 'There is no single schedule for everyone. Your root contrast, desired tone, hair history and preferred finish all matter. Ask Kyrin for a plan that distinguishes a tone refresh from additional lightening, and fits the upkeep you can realistically maintain.'
+        a: 'It depends on your root contrast, the tone you want and your hair history. A toner (a color step that adjusts the shade) usually needs refreshing sooner than the lightening itself. Ask Kyrin for a schedule that fits how often you want to come in.'
       },
       {
         q: 'How do I request a balayage appointment?',
-        a: 'Send an appointment request with your current color, goal and relevant color history. Mention if you are unsure whether balayage or highlights are right for you. Kyrin can discuss the service scope and quote pricing after consultation.'
+        a: 'Send a request with your current color, the result you want and any past color. Say so if you are unsure between balayage and highlights. Kyrin will follow up about the plan and a quote.'
       }
     ]
   },
@@ -125,9 +125,9 @@ export const services = [
     shortName: 'Color',
     title: 'Hair Color & Highlights in Las Vegas | Beauty by Kyrin',
     description: 'Discover hair color and highlights in Las Vegas with Beauty by Kyrin. Explore tone, brightness and dimension with a consultation for your next color appointment.',
-    kicker: 'Your color, with intention',
-    headline: 'Depth. Brightness. Your kind of color.',
-    lede: 'What would you like to see when you look in the mirror? A richer overall shade, selected ribbons of light, or softer contrast? Beauty by Kyrin offers hair color and highlights in Las Vegas, with a consultation to connect that vision to your current hair. You do not need the perfect salon vocabulary. Describe the change you want, and bring references that help make it visible.',
+    kicker: 'All-over color, foils and root work',
+    headline: 'All-over color, highlights or both.',
+    lede: 'Beauty by Kyrin offers all-over hair color, foil highlights and root color in Las Vegas. Book it for a richer overall shade, lighter pieces or softer contrast than you have now. You do not need salon terms to book. Describe the change you want and bring photos that show it. Kyrin compares those with your current color and history before suggesting a plan.',
     image: '/assets/highlights-blonde-dimension.webp',
     alt: 'Rear view of shoulder-length blonde highlights with darker dimension',
     bestFor: [
@@ -137,13 +137,13 @@ export const services = [
     ],
     notFor: [
       'You are hoping color will fix damage. Color can improve how hair looks, but it cannot rebuild it — if your ends are fragile, a treatment and a trim come before a color change.',
-      'You want a dramatic change but cannot commit to the upkeep. High-contrast blonde and vivid tones need regular refreshing; if that does not fit your life, say so and the plan changes.',
+      'You want a dramatic change but cannot commit to the upkeep. High-contrast blonde needs regular refreshing; if that does not fit your life, say so and the plan changes.',
       'You need a same-day result with no consultation and no color history. Box dye and old lightener behave unpredictably, and pretending otherwise is how hair gets damaged.',
     ],
     approach: [
       {
         title: 'Define the change you want',
-        body: 'Start with what is working and what is not. Is the color feeling too warm, too flat, too dark, or simply different from your current style? Separate the shade you want from the amount of brightness you want. Looking at both makes the conversation more precise. A photo you dislike can also be useful when you can explain the specific detail you want to avoid.'
+        body: 'Start with what is working and what is not. Is the color feeling too warm, too flat, too dark, or simply different from your current style? Separate the shade you want from the amount of brightness you want; treating them separately makes the plan more precise. A photo you dislike can also be useful when you can explain the specific detail you want to avoid.'
       },
       {
         title: 'Build from your starting point',
@@ -151,7 +151,7 @@ export const services = [
       },
       {
         title: 'Make the upkeep part of the design',
-        body: 'The best color plan is one you can continue to enjoy between appointments. Discuss visible regrowth, tone preferences and how often you want to return. Share how you usually wash, dry and style your hair so the care conversation is practical. Request a quote after consultation, including which services form part of the proposed appointment and which may be separate.'
+        body: 'Plan the upkeep before the color. Discuss visible regrowth, tone and how often you want to come back. Share how you usually wash, dry and style your hair so the care advice fits. Request a quote after consultation, including which services form part of the proposed appointment and which may be separate.'
       }
     ],
     considerations: [
@@ -162,19 +162,19 @@ export const services = [
     faq: [
       {
         q: 'Should I request all-over color or highlights?',
-        a: 'Describe the change you want first. An overall shade change and selected lighter sections serve different goals, and some looks involve more than one service. Kyrin can discuss the options after reviewing your current hair and inspiration.'
+        a: 'Describe the change you want and let Kyrin suggest the service. All-over color changes your whole shade; highlights lighten selected sections. Some looks use both.'
       },
       {
         q: 'What is the difference between partial and full highlights?',
-        a: 'These terms generally describe how much of the head is included in the placement. The right choice depends on where you want brightness and how you wear your hair. Ask what the proposed service includes rather than choosing solely by its name.'
+        a: 'Partial highlights cover part of the head, while full highlights go all over. The right one depends on where you want brightness and how you wear your hair. Ask what the quoted service includes rather than going by the name.'
       },
       {
         q: 'Can I make a big color change in one visit?',
-        a: 'That depends on your starting shade, previous color, hair condition and desired result. A consultation is needed to discuss the possibilities. A staged plan may be more appropriate, and an inspiration photo cannot establish the number of visits on its own.'
+        a: 'Sometimes. It depends on your starting shade, past color, the condition of your hair and the result you want. Bigger changes are often done in stages, and a photo alone cannot tell you how many visits it will take.'
       },
       {
         q: 'How much do color and highlights cost?',
-        a: 'Pricing is quoted after consultation based on the proposed service. Share your current color, hair history and goal when requesting an appointment, and ask about future maintenance as well as the first visit so you can plan the full commitment.'
+        a: 'Kyrin quotes once she knows your hair; prices are not published. Include your current color, hair history and goal in your request. Ask what the upkeep will cost as well as the first visit.'
       }
     ]
   },
@@ -186,9 +186,9 @@ export const services = [
     shortName: 'Cuts & styling',
     title: 'Haircuts & Styling in Las Vegas | Beauty by Kyrin',
     description: 'Explore haircuts, styling and blowouts in Las Vegas with Beauty by Kyrin. Discuss shape, length and a finish that fits how you wear your hair every day.',
-    kicker: 'Good shape changes everything',
-    headline: 'A cut that belongs to you.',
-    lede: 'A haircut should fit the way you live. Keep your length but change the shape, explore a shorter cut, or find a finish for an occasion. Beauty by Kyrin offers haircuts, styling and blowouts in Las Vegas. The starting point is your natural texture and the time you choose to spend styling. Bring the inspiration, along with an honest picture of your everyday routine.',
+    kicker: 'Cuts, styling and blowouts',
+    headline: 'A cut planned around how you style it.',
+    lede: 'Beauty by Kyrin offers haircuts, styling and blowouts in Las Vegas. You can keep your length and change the shape, go shorter, or book a finished style for an occasion. Kyrin starts with your natural texture and how much time you spend styling. Bring reference photos and an honest description of your everyday routine.',
     image: '/assets/photo-03.webp',
     alt: 'Shoulder-length highlighted haircut styled with soft movement',
     bestFor: [
@@ -203,11 +203,11 @@ export const services = [
     approach: [
       {
         title: 'Talk about your everyday hair',
-        body: 'Describe how your hair falls when you leave it alone, how you usually part it, and which pieces are difficult to style. Mention whether tying it back is important, whether you air-dry, and which tools you are comfortable using. These details help make a haircut conversation specific. The right question is not only how the cut looks styled, but how you expect to wear it afterward.'
+        body: 'Describe how your hair falls when you leave it alone, how you usually part it, and which pieces are difficult to style. Mention whether tying it back is important, whether you air-dry, and which tools you are comfortable using. These details shape the cut. The right question is not only how the cut looks styled, but how you expect to wear it afterward.'
       },
       {
         title: 'Agree on the shape and length',
-        body: 'Words like trim, short and soft can mean different things to different people. Use a visual reference and point to the length you have in mind. Talk through the shortest layers, the hair around the face and the outline of the cut before proceeding. If you are growing your hair, explain the longer-term goal so the conversation can include what to keep as well as what to remove.'
+        body: 'Words like trim, short and soft can mean different things to different people. Use a visual reference and point to the length you have in mind. Talk through the shortest layers, the hair around the face and the outline of the cut before proceeding. If you are growing your hair, explain the longer-term goal so you can agree on what to keep as well as what to cut.'
       },
       {
         title: 'Choose a finish you understand',
@@ -222,19 +222,19 @@ export const services = [
     faq: [
       {
         q: 'Can I keep my length and still change my haircut?',
-        a: 'Often, the conversation can focus on the outline, layers or pieces around the face while preserving much of the length. What makes sense depends on your current cut and goal. Be specific about the length you want to keep during consultation.'
+        a: 'Often, yes. The cut can change the outline, layers or pieces around the face while keeping most of the length. Say exactly how much length you want to keep at the consultation.'
       },
       {
         q: 'What should I bring to a haircut consultation?',
-        a: 'Bring a few reference photos and be ready to explain which details you like. It also helps to describe your usual styling routine, any areas you find difficult, and practical needs such as wearing your hair tied back for work or exercise.'
+        a: 'Bring a few reference photos and be ready to say which details you like. Also describe your usual styling routine, any areas that are hard to style, and practical needs like tying your hair back for work or exercise.'
       },
       {
         q: 'Does Beauty by Kyrin offer blowouts?',
-        a: 'Yes, blowouts are among the styling services offered. Include your preferred finish and any occasion date in your appointment request. Confirm what the service includes, availability and the quote before making plans around the appointment.'
+        a: 'Yes, blowouts are part of the styling services. Put your preferred finish and any event date in your request. Confirm what is included and the quote before you plan around the time.'
       },
       {
         q: 'How often should I book a haircut?',
-        a: 'That depends on the shape you want to maintain, your hair and whether you are growing it. A shorter outline and a longer style may call for different plans. Ask Kyrin about a practical return schedule for your particular cut.'
+        a: 'It depends on the shape and whether you are growing your hair out. Shorter cuts usually need trimming more often than longer styles. Ask Kyrin how often to come back for your cut.'
       }
     ]
   },
@@ -246,9 +246,9 @@ export const services = [
     shortName: 'Extensions',
     title: 'Hair Extensions in Las Vegas | Beauty by Kyrin',
     description: 'Consider hair extensions in Las Vegas with Beauty by Kyrin. Discuss length, fullness, blending, care and the full commitment before choosing your extension plan.',
-    kicker: 'More possibility, thoughtfully planned',
-    headline: 'The length you imagine. A plan that fits.',
-    lede: 'Hair extensions can be a conversation about length, fullness, or both. Beauty by Kyrin offers extension consultations in Las Vegas to help connect your desired look with your current hair and daily routine. The first decision is not simply how long to go. It is whether the proposed look, care requirements and ongoing appointments make sense for you. Share your inspiration, ask direct questions, and leave the planning stage with a clear understanding of the service before committing.',
+    kicker: 'Length, fullness or both',
+    headline: 'Decide on the upkeep before the length.',
+    lede: 'Beauty by Kyrin offers hair extensions in Las Vegas for added length, fullness or both. Every extension appointment starts with a consultation about your current hair and your daily routine. The first question is whether you can keep up with the care and the regular move-ups, when the extensions are moved back up toward the scalp as your hair grows. Ask about the method, the care and the full cost before you commit.',
     image: '/assets/extensions-blonde.webp',
     alt: 'Long blonde hair extensions styled in loose waves',
     bestFor: [
@@ -315,7 +315,7 @@ export const services = [
                       "Careful removal matters"
                 ]
           ],
-          "note": "You will find confident claims online that one method is always right for fine hair. It is not that simple — density, scalp condition and how you style day to day all change the answer. This is a consultation question, not a checkout question."
+          "note": "Some sources say one method is always best for fine hair. In practice, density, scalp condition and how you style your hair day to day all change the answer, so the method is chosen at the consultation."
     },
     approach: [
       {
@@ -339,19 +339,19 @@ export const services = [
     faq: [
       {
         q: 'Can extensions add fullness without a dramatic length change?',
-        a: 'Fullness can be a goal of an extension consultation as well as length. Whether a suitable plan is available depends on your current hair and the options offered. Bring references that show the amount of fullness you want, not only long hairstyles.'
+        a: 'Yes, fullness can be the goal instead of length. Whether it works depends on your current hair. Bring photos that show the fullness you want, not only long styles.'
       },
       {
         q: 'Which extension method does Beauty by Kyrin use?',
-        a: 'Ask Kyrin which methods are currently offered and which may be appropriate for your hair. Your consultation should cover the proposed option, the reasons for choosing it and the care it requires.'
+        a: 'Ask Kyrin which methods she currently offers and which suits your hair. The consultation should cover why that method fits and what care it needs.'
       },
       {
         q: 'How much do hair extensions cost?',
-        a: 'Extensions are quoted after consultation. The amount of hair, desired result and proposed services can affect the plan. Ask for both the initial quote and an explanation of maintenance, removal and possible future replacement costs before you commit.'
+        a: 'Extensions are quoted after a consultation. The amount of hair, the method and the result you want all affect the price. Ask about move-ups, removal and replacement hair as well as the first appointment.'
       },
       {
         q: 'What should I know before requesting an appointment?',
-        a: 'Share your current length, color history, desired result and any previous extension experience. Mention your usual exercise, swimming and styling habits. Request a consultation first so suitability, available options and the ongoing commitment can be discussed.'
+        a: 'Share your current length, color history, the result you want and any past extensions. Mention how often you exercise, swim and use heat. Ask for a consultation before booking the fitting.'
       }
     ]
   },
@@ -362,15 +362,15 @@ export const services = [
     name: 'Treatments & hair care',
     shortName: 'Treatments',
     title: 'Hair Treatments in Las Vegas | Beauty by Kyrin',
-    description: 'Explore deep conditioning, keratin services and scalp care in Las Vegas with Beauty by Kyrin. Discuss your hair concerns and a treatment plan before booking.',
-    kicker: 'Care with a clear purpose',
-    headline: 'Make room for the care your hair needs.',
-    lede: 'When your hair feels difficult to manage, start with what has changed. Perhaps the lengths feel dry or styling takes more effort. Beauty by Kyrin offers deep conditioning, keratin services and scalp care in Las Vegas. These are different services with different purposes. A consultation helps clarify the concern, discuss available options and decide what makes sense alongside your haircut, color and home routine.',
+    description: 'Explore deep conditioning and scalp care treatments in Las Vegas with Beauty by Kyrin. Describe your hair concerns and agree on a treatment plan before booking.',
+    kicker: 'Conditioning and scalp care',
+    headline: 'Start with what has changed.',
+    lede: 'Beauty by Kyrin offers deep conditioning and scalp care treatments in Las Vegas. Start by describing what has changed, such as dry lengths, frizz, or styling that takes longer than it used to. The two services do different jobs. Kyrin will ask about your recent color, your products and your routine before suggesting one, and whether it fits alongside a cut or color.',
     image: '/assets/photo-03.webp',
     alt: 'Shoulder-length hair with a smooth, softly waved finish',
     bestFor: [
       'You would like to discuss the feel and manageability of your hair and whether a conditioning service is appropriate.',
-      'You are considering a keratin service and want the product, process, expected finish and aftercare explained before deciding.',
+      'You want to know what a conditioning treatment can do for dry or color-treated hair before deciding.',
       'You want to ask about cosmetic scalp care and understand which salon services are available for your concerns.'
     ],
     notFor: [
@@ -380,11 +380,11 @@ export const services = [
     approach: [
       {
         title: 'Describe the concern, not just the treatment',
-        body: 'Tell Kyrin what you notice when washing, drying and styling your hair. Be specific about whether the issue is at the roots, through the lengths or mostly at the ends. Share recent color and chemical services, products you use regularly and changes to your routine. This gives the consultation more direction than requesting a treatment because its name sounds familiar.'
+        body: 'Tell Kyrin what you notice when washing, drying and styling your hair. Be specific about whether the issue is at the roots, through the lengths or mostly at the ends. Share recent color and chemical services, products you use regularly and changes to your routine. That tells Kyrin more than the name of a treatment would.'
       },
       {
         title: 'Understand the available options',
-        body: 'Deep conditioning, a keratin service and scalp care should not be treated as interchangeable. Ask what the proposed service is intended to do, which product is involved and what outcome is realistic for your hair. For a keratin service, discuss the process, aftercare and how it fits with previous or planned color. Confirm the details of the actual service rather than relying on a broad category name.'
+        body: 'Deep conditioning and scalp care do different jobs. Ask what the proposed service is meant to do, which product is used and what result is realistic for your hair. If you are asking about a smoothing service, check with Kyrin whether she offers it.'
       },
       {
         title: 'Connect salon care to your routine',
@@ -394,24 +394,24 @@ export const services = [
     considerations: [
       'Share all relevant color and chemical-service history. Ask how a proposed treatment fits with any other services you are planning.',
       'A salon service is not a medical diagnosis or treatment. Raise any persistent or concerning scalp symptoms with an appropriate healthcare professional.',
-      'Ask for the actual product and aftercare information before a keratin service. Do not assume every service with that name has the same process or ingredients.'
+      'Ask for the product and aftercare information before any treatment. Services with the same name can use different products.'
     ],
     faq: [
       {
         q: 'Which hair treatments does Beauty by Kyrin offer?',
-        a: 'The service offering includes deep conditioning, keratin services and scalp care. Availability and suitability should be discussed directly with Kyrin. Describe your concern when requesting an appointment so the conversation can focus on the most relevant options.'
+        a: 'Deep conditioning and scalp care. Describe your concern in your request so Kyrin can suggest the right one. For anything else, such as a smoothing service, ask whether she offers it.'
       },
       {
         q: 'How do I know which treatment to request?',
-        a: 'You do not need to select a product or service before the consultation. Explain what you are noticing, your current routine and the result you hope for. Kyrin can discuss the available services, their intended purpose and the proposed appointment scope.'
+        a: 'You do not need to pick one. Explain what you are noticing, your current routine and the result you want. Kyrin will suggest a service from there.'
       },
       {
         q: 'Can I combine a treatment with color or a haircut?',
-        a: 'Ask when making your request. The answer depends on the treatment and other services involved. Share everything you are considering so Kyrin can discuss the order, compatibility, appointment needs and pricing before the visit is confirmed.'
+        a: 'Often, but it depends on the treatment and the other services. List everything you are considering in your request. Kyrin will tell you the order, timing and price before the visit is confirmed.'
       },
       {
         q: 'Will a treatment permanently fix damaged hair?',
-        a: 'Do not assume that a cosmetic treatment can permanently restore damaged hair. Ask what improvement the selected service is intended to provide and what its limitations are. A useful consultation may also include haircut and home-care considerations.'
+        a: 'No. A treatment can improve how hair feels and behaves, but it cannot permanently repair broken hair. Damaged ends need to be cut off as your hair grows. Ask what the treatment will and will not do.'
       }
     ]
   }
@@ -435,22 +435,22 @@ export const guides = [
     readTime: '5 minute read',
     // First live on beautybykyrin.com (git history, Pacific time).
     datePublished: '2026-09-17',
-    dek: 'Choose the effect you want before you choose the technique. Balayage and traditional highlights can both create dimension; the right plan depends on your starting hair, desired brightness and maintenance preferences.',
+    dek: 'Decide on the effect before the technique. Balayage and foil highlights can both add dimension. Which one fits depends on your starting hair, how bright you want to go and how often you want to come back.',
     image: '/assets/highlights-blonde-waves.webp',
     alt: 'Smiling client with blonde highlights and face-framing waves',
     sections: [
       {
         heading: 'The useful difference is in the placement',
         paragraphs: [
-          'Balayage is a highlighting technique associated with freehand painting and graduated brightness. When clients ask for traditional highlights, they often mean selected sections placed in foils. These terms describe approaches to placing color, not a single finished shade. Either can be part of a blonde or brunette look, and a photo may show a combination of techniques.',
-          'That is why choosing between them from a name alone can be frustrating. Start by noticing where the light sits in the inspiration photo: close to the root, around the face, through the lengths or concentrated toward the ends. Those details are more useful than trying to identify every technique used.'
+          'Balayage usually means color painted on freehand, with brightness that builds gradually down the hair. Traditional highlights usually mean selected sections placed in foils. Both are ways of placing color, not a finished shade. Either can be part of a blonde or brunette look, and one inspiration photo may use both.',
+          'So look at where the light sits in the photo: close to the root, around the face, through the lengths or mostly at the ends. That tells you more than trying to name every technique used.'
         ]
       },
       {
         heading: 'Decide where you want to see brightness',
         paragraphs: [
-          'If you like a deeper root with brightness developing through the lengths, describe that contrast. If you want lighter pieces to be visible closer to the root, make that clear too. Neither preference automatically determines the whole service. Your current color, desired amount of lightness and previous work all influence the approach.',
-          'Look at the hairline and part in your references, not only the ends. Think about the way you wear your own hair: down, tucked behind your ears or pulled back. A color plan should consider what you want to see in those everyday arrangements.'
+          'If you like a deeper root with brightness building through the lengths, say so. If you want lighter pieces visible close to the root, say that too. Your current color, how light you want to go and any previous color work all shape the approach.',
+          'Look at the hairline and part in your photos, not only the ends. Think about how you wear your hair: down, tucked behind your ears or pulled back. The color has to work in those everyday styles.'
         ],
         list: [
           'Point to the root depth you prefer.',
@@ -462,29 +462,29 @@ export const guides = [
       {
         heading: 'Separate lightness from tone',
         paragraphs: [
-          'How light a color appears and whether it feels warm, neutral or cool are separate parts of the conversation. Two looks with similar brightness can feel very different because of their tone. Instead of saying only “more blonde,” explain whether you are drawn to a golden, creamy, beige or cooler-looking reference.',
-          'Those descriptions are a starting language, not a formula. Screens, lighting and editing can change how a color appears. Use more than one image when possible and let Kyrin know which specific tones you like or dislike. The achievable result still depends on the hair you bring to the appointment.'
+          'Lightness is how light the color is. Tone is whether it reads warm, neutral or cool. Two colors at the same lightness can look very different because of tone. Instead of “more blonde,” say whether you like a golden, creamy, beige or cooler reference.',
+          'Screens, lighting and editing change how color looks, so bring more than one photo and tell Kyrin which tones you like and dislike. What can be achieved still depends on the hair you bring in.'
         ]
       },
       {
         heading: 'Talk about grow-out and tone maintenance separately',
         paragraphs: [
-          'A blended placement can make the transition at the root feel softer, but “lower maintenance” should not be read as no maintenance. You may be comfortable with your root area while still wanting to refresh the tone or overall finish. Ask which parts of your proposed look will need attention and how to recognize when a return visit makes sense.',
-          'Be specific about your preferences. Saying that you would rather preserve more depth and return less often gives a consultation a useful constraint. Saying that you love a very bright result and are comfortable discussing its upkeep is equally helpful. There is no single maintenance schedule that fits every head of hair.'
+          'A blended placement softens the line at the root. You may still want the tone refreshed before the root bothers you. Ask which parts of the look will need attention and how to tell when it’s time to come back.',
+          'Give a clear limit. “I’d rather keep more depth and come in less often” is useful. So is “I want it very bright and I’m fine with the upkeep.” No single maintenance schedule fits every head of hair.'
         ]
       },
       {
         heading: 'Your starting point changes the plan',
         paragraphs: [
-          'Previously colored lengths, older highlights and a natural root can all be present on the same head of hair. Share at-home color as well as salon work, including anything you remember about products and dates. Do not omit something because it happened a long time ago or seems unrelated.',
-          'Ask whether your inspiration is a realistic first-visit goal or a direction to work toward. A significant change may need more than one appointment. The consultation should make the proposed scope, limits and price clear before you proceed. A technique name by itself cannot answer those questions.'
+          'One head of hair can have previously colored lengths, older highlights and a natural root all at once. Mention at-home color as well as salon work, with any products and dates you remember, even if it was a long time ago.',
+          'Ask whether your photo is realistic for a first visit or a direction to work toward. A big change may need more than one appointment. The consultation should make the scope, limits and price clear before you go ahead.'
         ]
       },
       {
         heading: 'Request the result, and let the consultation shape the service',
         paragraphs: [
-          'A useful request might be: “I have medium-brown hair with older highlights. I would like more brightness around my face, a soft root and a neutral-looking finish. I prefer a manageable maintenance plan.” That communicates more than choosing balayage from a menu without context.',
-          'Beauty by Kyrin offers balayage, color and highlights in Las Vegas. Send your current hair, inspiration and preferences when requesting a consultation. Pricing is quoted after the service plan is discussed, so ask about the first appointment and the care or future visits the proposed look may involve.'
+          'A useful request: “I have medium-brown hair with older highlights. I’d like more brightness around my face, a soft root and a neutral finish, with upkeep I can manage.” That says more than picking balayage from a menu.',
+          'Beauty by Kyrin offers balayage, color and highlights in Las Vegas. When you request a consultation, send a photo of your current hair, your inspiration and your preferences. Pricing is quoted after the plan is discussed, so ask about the first appointment and the upkeep the look will need.'
         ]
       }
     ],
@@ -492,11 +492,11 @@ export const guides = [
     faq: [
       {
         q: 'Is balayage always more subtle than highlights?',
-        a: 'No. Placement, contrast and the amount of brightness shape the result. Balayage can look bold, and highlights can look delicate. Use photos and specific preferences to describe the effect you want rather than relying on the technique name.'
+        a: 'No. Placement, contrast and the amount of brightness shape the result. Balayage can look bold, and highlights can look soft. Use photos and specific preferences to describe the effect you want.'
       },
       {
         q: 'Do I need to know which technique to book?',
-        a: 'No. Explain your current hair, color history and desired result when requesting an appointment. A consultation can help identify the appropriate service and clarify its scope before booking is confirmed.'
+        a: 'No. When you request an appointment, describe your current hair, color history and the result you want. The consultation settles which service fits and what it includes before the booking is confirmed.'
       }
     ]
   },
@@ -508,29 +508,29 @@ export const guides = [
     readTime: '5 minute read',
     // First live on beautybykyrin.com (git history, Pacific time).
     datePublished: '2026-09-17',
-    dek: 'The most useful preparation is clear communication: show where your hair is now, explain where you want to go and share what has been done to it. You do not need to arrive with the technical solution.',
+    dek: 'You don’t need to arrive with the technical answer. Show where your hair is now, explain where you want it to go and share what has been done to it.',
     image: '/assets/color-burgundy.webp',
     alt: 'Back view of long burgundy hair color styled in waves',
     sections: [
       {
         heading: 'Start with a current picture of your hair',
         paragraphs: [
-          'If you are making an initial request by text or through the website, a clear current photo helps explain your starting point. Choose natural, even light and avoid filters. Show the root area and the lengths, especially if they are different colors. A photo from months ago can be useful context, but it should not replace a current one.',
-          'Photos support the conversation; they do not replace an in-person assessment or establish a guaranteed result. Mention anything that is hard to see, such as a darker section underneath or a difference between the front and back. Plain descriptions are enough.'
+          'If you’re requesting by text or through the website, send a clear, current photo in natural, even light with no filter. Show the roots and the lengths, especially if they are different colors. An older photo can add context, but it doesn’t replace a current one.',
+          'Photos help, but they don’t replace seeing your hair in person or guarantee a result. Mention anything that’s hard to see, such as a darker section underneath or a difference between the front and back.'
         ]
       },
       {
         heading: 'Choose a few references and annotate them in words',
         paragraphs: [
-          'Two or three considered references are usually easier to discuss than an entire camera roll. For each one, identify the detail that matters: the depth at the root, the brightness near the face, the overall warmth or the contrast through the ends. You might love the color in a photo without wanting its haircut.',
-          'Include a reference with similar hair length or texture if you find one. It can make the conversation more concrete, while still leaving room for differences in density, lighting and styling. If an image shows something you do not want, say exactly which part. “I like the brightness but not that much contrast” is useful information.'
+          'Two or three references are easier to work from than a whole camera roll. For each one, name the detail you like: the depth at the root, the brightness near the face, the warmth or the contrast through the ends. You might love the color in a photo and not want the haircut.',
+          'If you can, include a reference with a length or texture similar to yours. If a photo shows something you don’t want, say which part. “I like the brightness but not that much contrast” is useful.'
         ]
       },
       {
         heading: 'Share your color and service history honestly',
         paragraphs: [
-          'A color consultation works better when the starting information is accurate. Share salon color, at-home dye, previous lightening and other chemical services that may still be relevant to your hair. Give approximate dates if exact ones are unavailable. If you do not know a product name, say that rather than guessing.',
-          'This is a planning conversation, not a test. There is no need to minimize an at-home experiment or leave out a result you disliked. Explain what happened and what you hope to change. If you have information from a previous appointment, bring it along as context.'
+          'Share salon color, at-home dye, previous lightening and any other chemical services still on your hair. Approximate dates are fine. If you don’t know a product name, say so instead of guessing.',
+          'There’s no need to play down an at-home experiment or leave out a result you disliked. Say what happened and what you want to change. If you have notes from a previous appointment, bring them.'
         ],
         list: [
           'Your most recent color or lightening service.',
@@ -542,22 +542,22 @@ export const guides = [
       {
         heading: 'Make your routine part of the brief',
         paragraphs: [
-          'The proposed look should be discussed alongside the way you live with your hair. Tell Kyrin whether you usually air-dry or heat-style, how you prefer to wear it and how much time you want to spend on it. Mention swimming or other habits you want the care plan to account for.',
-          'Be equally direct about future appointments and budget. Ask what maintaining the proposed color could involve, and which services may be separate from the first appointment. A look that fits your priorities is a more useful goal than choosing a dramatic reference without discussing its ongoing commitment.'
+          'Tell Kyrin whether you usually air-dry or heat-style, how you wear your hair and how much time you want to spend on it. Mention swimming or anything else the care plan should account for.',
+          'Be direct about budget and how often you can come back. Ask what keeping up the color could involve and which services are separate from the first appointment. A dramatic photo is less useful if the upkeep hasn’t been discussed.'
         ]
       },
       {
         heading: 'Confirm the plan before the appointment is finalized',
         paragraphs: [
-          'Ask what the proposed service includes and whether the desired result is a first-visit goal or a longer-term direction. Confirm pricing after consultation and ask how any changes to the scope would be discussed. If you have an event coming up, share the date early instead of assuming a major change can fit into a particular window.',
-          'Ask Kyrin for preparation instructions specific to your service, including how to arrive and whether anything needs to be completed in advance. Internet advice about washing, products or preparation may not match the actual service being planned. Direct instructions for your appointment are the ones to follow.'
+          'Ask what the service includes and whether your goal is realistic for a first visit or a longer-term direction. Confirm pricing after the consultation and ask how changes to the scope would be handled. If you have an event coming up, give the date early. A big change may not fit before it.',
+          'Ask Kyrin how to prepare for your specific service, including how to arrive and whether anything needs doing in advance. General internet advice about washing or products may not fit the service being planned.'
         ]
       },
       {
         heading: 'Use a simple appointment request',
         paragraphs: [
-          'You can keep the first message brief: “My hair is currently dark blonde with older highlights. I would like a softer, brighter look around the face. I have used at-home color, and I can share photos. I would like to discuss options and a maintenance plan.” Add your preferred contact details and general availability.',
-          'Beauty by Kyrin offers color, highlights and balayage in Las Vegas. An appointment request starts a conversation; it does not confirm a slot or a final price. Use that conversation to make sure the service, expectations and next steps are understood before the appointment is confirmed.'
+          'Keep the first message short: “My hair is dark blonde with older highlights. I’d like a softer, brighter look around the face. I’ve used at-home color, and I can send photos. I’d like to talk about options and upkeep.” Add your contact details and general availability.',
+          'Beauty by Kyrin offers color, highlights and balayage in Las Vegas. A request doesn’t confirm a time or a final price. The appointment exists once Kyrin confirms it, after the service, expectations and next steps are clear.'
         ]
       }
     ],
@@ -565,11 +565,11 @@ export const guides = [
     faq: [
       {
         q: 'Should I wash my hair before my color appointment?',
-        a: 'Ask Kyrin for the preparation instructions for your particular service. There is no need to follow a blanket internet rule without knowing the appointment plan. Mention any products you use heavily and clarify how you should arrive.'
+        a: 'Ask Kyrin, because it depends on the service. Mention any products you use heavily and ask how you should arrive. A blanket rule from the internet may not fit your appointment.'
       },
       {
         q: 'What if I am unsure what color would suit me?',
-        a: 'Bring a few examples of colors you like and explain how much change you are comfortable with. Start with preferences for brightness, warmth and upkeep. You can use the consultation to narrow the direction before choosing a service.'
+        a: 'Bring a few examples of colors you like and say how much change you’re comfortable with. Start with how bright, how warm and how much upkeep you want. The consultation can narrow the direction before you choose a service.'
       }
     ]
   },
@@ -581,36 +581,36 @@ export const guides = [
     readTime: '5 minute read',
     // First live on beautybykyrin.com (git history, Pacific time).
     datePublished: '2026-09-17',
-    dek: 'A good extension decision considers more than the finished length. Use the consultation to understand suitability, blending, the option being proposed and the time and budget needed after the first appointment.',
+    dek: 'Finished length is only part of the decision. Use the consultation to find out whether extensions suit your hair, how they will blend, which option is proposed and what it costs in time and money after the first appointment.',
     image: '/assets/extensions-highlights-blonde.webp',
     alt: 'Long blonde extensions and highlights shown from the back in soft waves',
     sections: [
       {
         heading: 'Define whether you want length, fullness or both',
         paragraphs: [
-          'Start by describing the change you want to see. More fullness through the ends is a different goal from a dramatic increase in length. Bring references that illustrate your actual priority, and point out the details you like. If the photo also has a different color or heavily styled finish, separate those elements from the extension goal.',
-          'Show your current hair as well as the inspiration. Ask what kind of blend may be possible from your present length and shape, and whether any cutting or color work would be part of the proposed plan. Do not assume that choosing a length alone establishes the entire service.'
+          'Start with the change you want. More fullness through the ends is a different goal from a lot more length. Bring photos that show your actual priority. If a photo also has a different color or a heavily styled finish, say which parts are the extension goal.',
+          'Show your current hair too. Ask what blend is possible from your present length and shape, and whether a cut or color work would be part of the plan. Picking a length doesn’t define the whole service.'
         ]
       },
       {
         heading: 'Ask about suitability before selecting an option',
         paragraphs: [
-          'A consultation should consider your current hair, previous services and what you want to achieve. Ask whether the available extension options are appropriate for you and what limitations need to be considered. If you have worn extensions before, explain what you liked, what felt uncomfortable and which parts of the routine were difficult.',
-          'There is no need to arrive committed to a particular method because it appears frequently online. Ask which methods Kyrin currently offers and why a proposed option may fit your needs. The right conversation starts with your hair and your routine, not a trending technique.'
+          'Ask whether the extension options available suit your current hair and previous services, and what limits apply. If you’ve worn extensions before, say what you liked, what felt uncomfortable and which parts of the routine were hard.',
+          'You don’t need to arrive set on a method you’ve seen online. Ask which methods Kyrin currently offers and why a particular option might fit your hair and routine.'
         ]
       },
       {
         heading: 'Understand how the finished hair will blend',
         paragraphs: [
-          'A convincing blend involves the relationship between your own hair and the added hair. Discuss color, length, shape and the way you usually style it. Ask to understand the proposed result both down and in the styles you wear most often. Mention if you rely on a ponytail, wear your hair away from your face or prefer to spend little time styling.',
-          'Use photos as discussion tools rather than a guarantee. Density, texture, styling and lighting change how a finished hairstyle reads. Ask what additional work is proposed to connect the look, and whether that work is included in the quote or booked separately.'
+          'A convincing blend depends on how your own hair and the added hair match in color, length and shape. Ask how the result would look worn down and in the styles you wear most. Mention if you rely on a ponytail, wear your hair off your face or want to spend little time styling.',
+          'Photos aren’t a guarantee. Density, texture, styling and lighting all change how a finished style looks. Ask what extra work is planned to blend the look, and whether it’s in the quote or booked separately.'
         ]
       },
       {
         heading: 'Request the full cost picture',
         paragraphs: [
-          'The initial appointment is only one part of the financial decision. Ask what the quote includes and what could be charged separately. Clarify the cost of the hair, application, any blending or color services, ongoing appointments and eventual removal. If replacement hair may be needed later, ask how that decision is made.',
-          'A lower initial figure does not answer questions about the longer-term commitment. Compare the scope of what is being proposed, not just a headline price. Pricing at Beauty by Kyrin is quoted after consultation. Use that discussion to decide whether the whole plan fits your budget before committing.'
+          'The first appointment is only part of the cost. Ask what the quote includes and what is charged separately: the hair, application, any blending or color, maintenance appointments and removal. If replacement hair may be needed later, ask how that is decided.',
+          'A lower starting price says nothing about the long-term cost, so compare whole plans. Pricing at Beauty by Kyrin is quoted after consultation, so you can check the full plan against your budget before committing.'
         ],
         list: [
           'What exactly is included in the first appointment?',
@@ -622,15 +622,15 @@ export const guides = [
       {
         heading: 'Be realistic about daily care and future visits',
         paragraphs: [
-          'Ask for instructions specific to the option being proposed. Discuss washing, drying, brushing, styling and sleeping, along with products or tools that may be needed. Mention swimming, exercise, travel and anything else you want the plan to accommodate. Those details can influence whether you will be comfortable with the care routine.',
-          'Do not borrow a maintenance schedule from a different extension method or another person. Ask when follow-up care would be needed, what changes you should contact Kyrin about and how removal is handled. Make sure the answers are clear before choosing the service, especially if your schedule makes regular appointments difficult.'
+          'Ask for care instructions for the specific option proposed: washing, drying, brushing, styling and sleeping, plus any products or tools you’ll need. Mention swimming, exercise and travel. Those details decide whether the routine will work for you.',
+          'Don’t borrow a maintenance schedule from another extension method or another person. Ask when follow-up appointments are needed, what changes to contact Kyrin about and how removal works. Get clear answers before booking, especially if regular appointments are hard to fit in.'
         ]
       },
       {
         heading: 'Leave with a clear next step',
         paragraphs: [
-          'Before proceeding, you should understand the proposed option, realistic goal, service scope, quote and ongoing care. It is reasonable to need time to consider that information. If an essential question remains unanswered, bring it back into the conversation instead of filling in the gap with assumptions.',
-          'To request an extension consultation with Beauty by Kyrin in Las Vegas, share your current length, desired result and relevant hair history. Mention whether your priority is length or fullness, and any past extension experience. The consultation is the place to discuss what is possible and whether the plan is right for you.'
+          'Before going ahead, you should know the proposed option, a realistic goal, what the service covers, the quote and the ongoing care. It’s fine to take time to think it over. If a key question is still open, ask it again instead of guessing.',
+          'To request an extension consultation with Beauty by Kyrin in Las Vegas, send your current length, the result you want and your hair history. Say whether length or fullness matters more, and mention any past extensions.'
         ]
       }
     ],
@@ -638,11 +638,11 @@ export const guides = [
     faq: [
       {
         q: 'Can I choose extensions based on a photo alone?',
-        a: 'A photo is useful inspiration, but it does not establish suitability, the amount of hair needed or the right option. The plan also needs to consider your current hair, everyday habits, desired result and ongoing care.'
+        a: 'No. A photo is good inspiration, but it can’t show whether extensions suit your hair, how much hair you’d need or which option is right. The plan also depends on your current hair, your habits and the care you’re willing to do.'
       },
       {
         q: 'Is extension maintenance included in the initial price?',
-        a: 'Do not assume it is. Ask for a clear explanation of the initial quote and which future services are separate. Confirm maintenance, removal and possible replacement costs as part of the consultation.'
+        a: 'Don’t assume it is. Ask what the first quote covers and which future services are separate. Confirm maintenance, removal and possible replacement costs at the consultation.'
       }
     ]
   }
