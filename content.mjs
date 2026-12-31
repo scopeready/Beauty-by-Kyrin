@@ -5,6 +5,8 @@
 export const services = [
   {
     slug: 'balayage',
+    // Deliberate cross-links (docs/KEYWORD-MAP.md §4), not just the next three.
+    related: ['color-and-highlights','hair-treatments','haircuts-and-styling'],
     name: 'Balayage',
     shortName: 'Balayage',
     title: 'Balayage in Las Vegas | Beauty by Kyrin',
@@ -117,6 +119,8 @@ export const services = [
   },
   {
     slug: 'color-and-highlights',
+    // Deliberate cross-links (docs/KEYWORD-MAP.md §4), not just the next three.
+    related: ['balayage','hair-treatments','haircuts-and-styling'],
     name: 'Color & highlights',
     shortName: 'Color',
     title: 'Hair Color & Highlights in Las Vegas | Beauty by Kyrin',
@@ -176,6 +180,8 @@ export const services = [
   },
   {
     slug: 'haircuts-and-styling',
+    // Deliberate cross-links (docs/KEYWORD-MAP.md §4), not just the next three.
+    related: ['color-and-highlights','balayage','hair-extensions'],
     name: 'Haircuts & styling',
     shortName: 'Cuts & styling',
     title: 'Haircuts & Styling in Las Vegas | Beauty by Kyrin',
@@ -234,6 +240,8 @@ export const services = [
   },
   {
     slug: 'hair-extensions',
+    // Deliberate cross-links (docs/KEYWORD-MAP.md §4), not just the next three.
+    related: ['color-and-highlights','haircuts-and-styling','hair-treatments'],
     name: 'Hair extensions',
     shortName: 'Extensions',
     title: 'Hair Extensions in Las Vegas | Beauty by Kyrin',
@@ -349,6 +357,8 @@ export const services = [
   },
   {
     slug: 'hair-treatments',
+    // Deliberate cross-links (docs/KEYWORD-MAP.md §4), not just the next three.
+    related: ['balayage','color-and-highlights','hair-extensions'],
     name: 'Treatments & hair care',
     shortName: 'Treatments',
     title: 'Hair Treatments in Las Vegas | Beauty by Kyrin',

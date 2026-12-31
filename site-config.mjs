@@ -86,6 +86,9 @@ export const site = {
   certifications: [],
   productLines: [],
   languages: [],
+  // A few sentences in Kyrin's own words about why she does this. Blank: the
+  // quote block on /about is omitted. Never written on her behalf.
+  ownWords: '',
 
   // --- Build / deployment --------------------------------------------------
   origin: (env('SITE_URL') || 'https://www.beautybykyrin.com').replace(/\/$/, ''),

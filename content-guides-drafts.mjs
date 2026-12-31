@@ -290,5 +290,135 @@ export const newGuides = [
       }
     ],
     relatedServices: ['hair-treatments', 'color-and-highlights', 'hair-extensions']
+  },
+  {
+    slug: 'does-balayage-damage-hair',
+    title: 'Does Balayage Damage Your Hair?',
+    description: 'Balayage skips foil heat and usually leaves your roots alone, but it is still lightener. What that means for your hair, and how the damage is kept in check.',
+    category: 'The color conversation',
+    readTime: '5 minute read',
+    dek: 'Short answer: balayage uses lightener, and lightener always changes the hair. The useful questions are how much change your hair can take, and what keeps the result healthy enough to enjoy.',
+    image: '/assets/brunette-balayage-waves.webp',
+    alt: 'Side profile of long brunette hair with soft caramel balayage and loose waves',
+    sections: [
+      {
+        heading: 'The honest answer: lightening is never zero-impact',
+        paragraphs: [
+          'To make hair lighter, lightener opens the outer cuticle and breaks down some of the natural pigment inside the strand. That process also weakens some of the internal bonds that give hair its strength and elasticity. Balayage is a way of placing that lightener; it does not use a different chemistry. So any honest answer starts with yes, balayage changes your hair.',
+          'What varies enormously is how much. A soft, sun-kissed balayage on healthy, uncolored brunette hair is a very different event from lifting dark box-dyed lengths to pale blonde. The technique name tells you less about the risk than your starting point and your goal do.'
+        ]
+      },
+      {
+        heading: 'Why balayage is often gentler than all-over lightening',
+        paragraphs: [
+          'Balayage is painted onto selected sections rather than applied to every strand, so a large share of your hair is usually left untouched. It also tends to keep the lightener away from the root, which means the scalp area and new growth are often spared, and the grow-out is softer, so you may need fewer lightening sessions in a year.',
+          'Fewer sessions is the quiet advantage. Damage builds up when the same lengths are lightened again and again. A placement that grows out gracefully can mean less lightener on your hair over twelve months, even if each individual appointment is similar.'
+        ],
+        list: [
+          'Less of the hair is lightened at each visit.',
+          'The root area is usually left alone.',
+          'A softer grow-out can mean fewer lightening appointments a year.',
+          'Toning and gloss visits between lightening sessions add shine without adding lift.'
+        ]
+      },
+      {
+        heading: 'What actually raises the risk',
+        paragraphs: [
+          'Previous color is the big one. Box dye, older salon color, henna, keratin treatments and earlier lightening all change how hair responds, sometimes unpredictably. Fine or already fragile hair, a very large jump in lightness in one sitting, and heavy hot-tool use afterwards all add to it as well.',
+          'This is why a full hair history matters more than the inspiration photo. If something was done to your hair, even years ago and even if it seems irrelevant, say so. A strand test may be suggested when the history is uncertain, and it is worth agreeing to.'
+        ]
+      },
+      {
+        heading: 'How damage is kept in check',
+        paragraphs: [
+          'Much of the protection is in the plan rather than in a product: lightening only as far as your hair can comfortably go today, spreading a big change across more than one visit, and keeping lightener off lengths that are already light enough. Ask in your consultation whether a bond-building treatment will be used during lightening and whether one is recommended afterwards.',
+          'At home, the basics do most of the work: a gentle shampoo, conditioner every wash, heat protection before every hot tool, and lower heat settings. In the dry Las Vegas air, lightened hair loses moisture quickly, so a leave-in conditioner is worth the habit.'
+        ]
+      },
+      {
+        heading: 'Questions to ask before you book',
+        paragraphs: [
+          'You do not need to know the chemistry to protect your hair. You only need to ask clear questions and give honest answers about what your hair has been through. Beauty by Kyrin offers balayage at 4005 S El Capitan Way, Suite 4, Las Vegas. Send a daylight photo of your hair as it is now, your inspiration, and your color history when you request a consultation.'
+        ],
+        list: [
+          'Is my goal realistic in one visit, or should it be staged?',
+          'Will a bond-building treatment be part of the service?',
+          'How often will this need toning, and how often lightening?',
+          'What should I change in my routine afterwards?'
+        ]
+      }
+    ],
+    faq: [
+      {
+        q: 'Is balayage less damaging than highlights?',
+        a: 'Often a little, but not because of different chemistry. Both use lightener. Balayage usually lightens less of the hair and leaves the root alone, and its softer grow-out can mean fewer lightening appointments a year. Your starting hair and how far you lift matter more than the technique name.'
+      },
+      {
+        q: 'Can I get balayage if my hair is already damaged?',
+        a: 'Sometimes, with a more conservative plan. Very compromised hair may need treatments and trims first, or a smaller change spread across visits. Describe your hair honestly and ask whether a strand test makes sense before any lightening is agreed.'
+      },
+      {
+        q: 'Is balayage safe for fine hair?',
+        a: 'It can be. Fine hair has less margin, so the lightening is usually kept softer and the placement more deliberate. Ask for a plan that prioritizes condition over maximum brightness on the first visit.'
+      }
+    ],
+    relatedServices: ['balayage', 'hair-treatments', 'color-and-highlights']
+  },
+  {
+    slug: 'how-often-balayage-touch-up',
+    title: 'How Often Does Balayage Need Touching Up?',
+    description: 'Most balayage holds for eight to twelve weeks, and some styles stretch to four months. What decides which one you are, and what a refresh appointment involves.',
+    category: 'Living with your color',
+    readTime: '4 minute read',
+    dek: 'Balayage is known as the low-maintenance option, and it often is. But low maintenance is not no maintenance: tone fades on its own schedule, and grow-out on another.',
+    image: '/assets/photo-02.webp',
+    alt: 'Long blonde hair with darker roots and softly blended highlights',
+    sections: [
+      {
+        heading: 'The typical range, and why it is a range',
+        paragraphs: [
+          'Many people refresh balayage somewhere between eight and twelve weeks, and a soft, lived-in placement on darker hair can often stretch to three or four months. A bright, high-contrast blonde close to the root usually needs attention sooner.',
+          'The range exists because two separate things happen at once: your toner fades, and your hair grows. They rarely run on the same clock, which is why one appointment can feel overdue while another feels early.'
+        ]
+      },
+      {
+        heading: 'Tone fades first',
+        paragraphs: [
+          'Toner is what refines the shade of lightened hair, softening brassiness or warmth. It fades with washing, heat, sun and hard water, which Las Vegas has plenty of. For many blondes, the first sign that a visit is due is not regrowth but a warmer or duller tone after five to eight weeks.',
+          'A toner or gloss appointment between lightening visits can bring the shade back without adding more lightener, which is kinder to the hair and usually shorter.'
+        ]
+      },
+      {
+        heading: 'Grow-out sets the lightening schedule',
+        paragraphs: [
+          'Balayage is designed to grow out without a hard line, so the root rarely forces the timing. What usually prompts a lightening refresh is that the brightness has drifted too far down the hair, or the pieces around the face no longer feel bright enough.',
+          'Your placement decides this. A deeper, diffused root buys time; brightness painted close to the part asks for more frequent visits. If maintenance matters to you, say so in your consultation, so the placement can be planned around how often you want to come in.'
+        ],
+        list: [
+          'Softer root and lower contrast: usually the longest gaps.',
+          'Bright face-framing pieces: often refreshed sooner.',
+          'Toning between visits: keeps the shade right with no extra lift.',
+          'Regular trims: keep the lightened ends healthy and the shape sharp.'
+        ]
+      },
+      {
+        heading: 'Making it last longer at home',
+        paragraphs: [
+          'Wash less often and in cooler water, use a color-safe shampoo, and use a purple or blue shampoo only as often as your tone actually needs it. Heat protection, a leave-in conditioner and some shade from the desert sun all slow the fade.',
+          'When you are ready, Beauty by Kyrin offers balayage refreshes at 4005 S El Capitan Way, Suite 4, Las Vegas. Text 702-533-8176 with a daylight photo of your hair as it is now, and mention when it was last lightened and toned.'
+        ]
+      }
+    ],
+    faq: [
+      {
+        q: 'How long does balayage last?',
+        a: 'Often eight to twelve weeks before a refresh, and sometimes three to four months for a soft placement on darker hair. Tone usually fades before regrowth becomes noticeable, so a toner or gloss visit can extend the time between lightening appointments.'
+      },
+      {
+        q: 'What is the difference between a toner visit and a full refresh?',
+        a: 'A toner or gloss visit adjusts the shade and adds shine without lightening. A full refresh adds new brightness where the hair has grown or faded. Ask which one your hair needs when you book.'
+      }
+    ],
+    relatedServices: ['balayage', 'color-and-highlights', 'hair-treatments']
   }
 ];

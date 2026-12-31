@@ -82,6 +82,9 @@ const person = {
   knowsAbout:['Balayage','Hair color','Highlights','Haircuts and styling','Hair extensions','Hair treatments'],
 };
 if (sameAs.length) person.sameAs = sameAs;
+if (site.school) person.alumniOf = {'@type':'EducationalOrganization', name:site.school};
+if (site.languages.length) person.knowsLanguage = site.languages;
+if (site.ownWords) person.description = site.ownWords;
 // A2 is unfilled, so hasCredential is omitted entirely. Never invent a licence.
 if (site.license.display && site.license.number) {
   person.hasCredential = {
