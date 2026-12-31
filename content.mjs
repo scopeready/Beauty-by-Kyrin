@@ -419,11 +419,12 @@ export const services = [
 
 import { newGuides } from './content-guides-drafts.mjs';
 
-// Drafts written for Kyrin to personalize before they carry her byline. They are
-// excluded from the built site — no URL, no sitemap entry, no listing — until
-// she has reviewed each one and the flag is removed. Set PUBLISH_DRAFTS=true to
-// render them on a preview deployment so she can read them in place.
-const drafts = newGuides.map(guide => ({ ...guide, draft: true }));
+// Guides from content-guides-drafts.mjs. The five in it were approved for
+// publication in December 2026. A new guide added there stays out of the built
+// site — no URL, no sitemap entry, no listing — while it carries `draft: true`;
+// remove the flag once it is approved. PUBLISH_DRAFTS=true renders drafts on a
+// preview deployment so they can be read in place.
+const drafts = newGuides.map(guide => ({ ...guide, draft: guide.draft === true }));
 
 export const guides = [
   {

@@ -1,3 +1,5 @@
+// Journal guides written for review. Each is published unless it carries
+// `draft: true` (see content.mjs). Add new, unapproved guides with that flag.
 export const newGuides = [
   {
     slug: 'switching-hair-stylists',
