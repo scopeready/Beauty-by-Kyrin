@@ -162,7 +162,7 @@ function head(page, forceNoIndex = false) {
   return `<title>${esc(page.title)}</title>
 <meta name="description" content="${esc(page.description)}">
 <meta name="robots" content="${robots}">
-<meta name="theme-color" content="#15110f">
+${page.path === '/' && site.googleSiteVerification ? `<meta name="google-site-verification" content="${esc(site.googleSiteVerification)}">\n` : ''}${page.path === '/' && site.bingSiteVerification ? `<meta name="msvalidate.01" content="${esc(site.bingSiteVerification)}">\n` : ''}<meta name="theme-color" content="#15110f">
 <link rel="canonical" href="${esc(url)}">
 <meta property="og:type" content="${page.guide ? 'article' : 'website'}">
 <meta property="og:locale" content="en_US">
