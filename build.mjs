@@ -137,7 +137,7 @@ function schema(page) {
   }
   if (page.guide) {
     const articleId = `${url}#article`;
-    graph.push({'@type':'Article','@id':articleId,headline:page.guide.title || page.title,description:page.description,url,image:absolute(page.guide.image || '/assets/og-image.jpg'),mainEntityOfPage:{'@id':webPage['@id']},author:{'@type':'Organization','@id':businessId,name:site.name,url:absolute('/about')},publisher:{'@id':businessId},inLanguage:'en-US'});
+    graph.push({'@type':'Article','@id':articleId,headline:page.guide.title || page.title,description:page.description,url,image:absolute(page.guide.image || '/assets/og-image.jpg'),mainEntityOfPage:{'@id':webPage['@id']},author:{'@type':'Organization','@id':businessId,name:site.name,url:absolute('/about')},publisher:{'@id':businessId},inLanguage:'en-US',...(page.guide.datePublished?{datePublished:page.guide.datePublished,dateModified:page.guide.dateModified||page.guide.datePublished}:{})});
     webPage.mainEntity = {'@id':articleId};
   }
   return JSON.stringify({'@context':'https://schema.org','@graph':graph}).replace(/</g, '\\u003c');

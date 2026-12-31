@@ -7,6 +7,8 @@ export const newGuides = [
     description: 'Leaving a hair stylist feels personal. Here is how to start with someone new in Las Vegas, what to bring and how to tell if the fit is right.',
     category: 'Starting somewhere new',
     readTime: '6 minute read',
+    // First live on beautybykyrin.com (git history, Pacific time).
+    datePublished: '2026-12-31',
     dek: 'Most people stay with a stylist long after the work stopped suiting them, because leaving feels like a breakup. It does not have to be one. Here is a calm way to move on, and a way to judge a new stylist in a single appointment.',
     image: '/assets/photo-03.webp',
     alt: 'Shoulder-length layered hair with highlights, softly styled',
@@ -111,6 +113,8 @@ export const newGuides = [
     description: 'Hair color is a standing commitment, not a one-off. Here is how regrowth, toner fade and trims stack up over a year, and how to pick upkeep you can keep.',
     category: 'Planning the upkeep',
     readTime: '7 minute read',
+    // First live on beautybykyrin.com (git history, Pacific time).
+    datePublished: '2026-12-31',
     dek: 'The question people ask is what a color costs. The more useful question is how often it needs you. Regrowth, tone and trims run on separate clocks, and adding those clocks up before you start is the difference between a color you enjoy and one you resent.',
     image: '/assets/photo-02.webp',
     alt: 'Long blonde hair with darker roots and blended highlights',
@@ -204,6 +208,8 @@ export const newGuides = [
     description: 'Dry desert air, very hard water, pool copper and relentless sun all work on color-treated hair. Here is what each one does and a practical Las Vegas routine.',
     category: 'Living here',
     readTime: '7 minute read',
+    // First live on beautybykyrin.com (git history, Pacific time).
+    datePublished: '2026-12-31',
     dek: 'Hair behaves differently in the Mojave. Between single-digit humidity, some of the hardest tap water in the country, year-round sun and a lot of pools, Las Vegas puts specific pressures on colored hair and extensions. Knowing which pressure is causing which problem makes the routine obvious.',
     image: '/assets/color-brunette-waves.webp',
     alt: 'Side view of brunette hair with lighter dimension, styled in waves',
@@ -299,6 +305,8 @@ export const newGuides = [
     description: 'Balayage skips foil heat and usually leaves your roots alone, but it is still lightener. What that means for your hair, and how the damage is kept in check.',
     category: 'The color conversation',
     readTime: '5 minute read',
+    // First live on beautybykyrin.com (git history, Pacific time).
+    datePublished: '2026-12-31',
     dek: 'Short answer: balayage uses lightener, and lightener always changes the hair. The useful questions are how much change your hair can take, and what keeps the result healthy enough to enjoy.',
     image: '/assets/brunette-balayage-waves.webp',
     alt: 'Side profile of long brunette hair with soft caramel balayage and loose waves',
@@ -372,6 +380,8 @@ export const newGuides = [
     description: 'Most balayage holds for eight to twelve weeks, and some styles stretch to four months. What decides which one you are, and what a refresh appointment involves.',
     category: 'Living with your color',
     readTime: '4 minute read',
+    // First live on beautybykyrin.com (git history, Pacific time).
+    datePublished: '2026-12-31',
     dek: 'Balayage is known as the low-maintenance option, and it often is. But low maintenance is not no maintenance: tone fades on its own schedule, and grow-out on another.',
     image: '/assets/photo-02.webp',
     alt: 'Long blonde hair with darker roots and softly blended highlights',

@@ -195,6 +195,14 @@ const filterValues = tags(portfolioHtml,'button').filter(button => 'data-filter'
 check(filterValues.length === 5 && ['all','color','highlights','extensions','cuts'].every(value => filterValues.includes(value)), 'Portfolio filter options are incomplete');
 const combinedCard = cards.find(card => card.attr.id === 'blonde-extensions-highlights');
 check(['highlights','extensions'].every(value => combinedCard?.attr['data-category'].split(/\s+/).includes(value)), 'Combined extensions/highlights photo must have both categories');
+// Every published article carries a real publication date, visible and in schema.
+for (const [route, html] of files) {
+  if (!/^\/journal\/[^/]+$/.test(route)) continue;
+  const iso = html.match(/"datePublished":"(\d{4}-\d{2}-\d{2})"/)?.[1];
+  check(Boolean(iso), `${route}: Article schema missing datePublished`);
+  check(Boolean(iso) && html.includes(`<time datetime="${iso}">`), `${route}: publication date not shown on the page`);
+  check(!iso || iso <= new Date().toISOString().slice(0,10), `${route}: datePublished is in the future`);
+}
 for (const route of ['/','/about']) {
   const html = files.get(route) || '';
   check(!html.includes('/assets/kyrin-portrait.webp'), `${route}: old portrait remains in generated output`);

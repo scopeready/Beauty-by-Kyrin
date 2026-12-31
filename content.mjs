@@ -433,6 +433,8 @@ export const guides = [
     description: 'Compare balayage and highlights by placement, brightness, grow-out and upkeep. Use this practical guide to prepare for a color consultation in Las Vegas.',
     category: 'The color conversation',
     readTime: '5 minute read',
+    // First live on beautybykyrin.com (git history, Pacific time).
+    datePublished: '2026-09-17',
     dek: 'Choose the effect you want before you choose the technique. Balayage and traditional highlights can both create dimension; the right plan depends on your starting hair, desired brightness and maintenance preferences.',
     image: '/assets/highlights-blonde-waves.webp',
     alt: 'Smiling client with blonde highlights and face-framing waves',
@@ -504,6 +506,8 @@ export const guides = [
     description: 'Prepare for your hair color consultation with useful photos, an honest color history and questions about cost, upkeep and the result you want to achieve.',
     category: 'Before the appointment',
     readTime: '5 minute read',
+    // First live on beautybykyrin.com (git history, Pacific time).
+    datePublished: '2026-09-17',
     dek: 'The most useful preparation is clear communication: show where your hair is now, explain where you want to go and share what has been done to it. You do not need to arrive with the technical solution.',
     image: '/assets/color-burgundy.webp',
     alt: 'Back view of long burgundy hair color styled in waves',
@@ -575,6 +579,8 @@ export const guides = [
     description: 'Explore the questions to ask before hair extensions: suitability, blending, method, care, maintenance and the full cost of your proposed extension plan.',
     category: 'The extension decision',
     readTime: '5 minute read',
+    // First live on beautybykyrin.com (git history, Pacific time).
+    datePublished: '2026-09-17',
     dek: 'A good extension decision considers more than the finished length. Use the consultation to understand suitability, blending, the option being proposed and the time and budget needed after the first appointment.',
     image: '/assets/extensions-highlights-blonde.webp',
     alt: 'Long blonde extensions and highlights shown from the back in soft waves',
