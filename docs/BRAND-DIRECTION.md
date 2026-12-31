@@ -137,7 +137,7 @@ The rhythm is **one container, one section padding, one gutter**. There is no sp
 
 ## 5. Photography direction
 
-**What is actually in `assets/`:** real client work supplied by Kyrin — burgundy colour, blonde highlights (three variants), brunette colour on a bob and on waves, blonde extensions, extensions-with-highlights, three original `photo-0*.webp` frames, plus `kyrin-portrait.webp` and `kyrin-cutout-v2.webp` (a true alpha cutout used for the About hero). Two video files (`kyrin-journey.mp4`, `kyrin-journey-mobile.mp4`) with matching poster PNGs.
+**What is actually in `assets/`:** real client work supplied by Kyrin — burgundy colour, blonde highlights (three variants), brunette colour on a bob and on waves, blonde extensions, extensions-with-highlights, three original `photo-0*.webp` frames, plus `kyrin-portrait.webp` and `kyrin-portrait-v3.webp` (a true alpha cutout used for the About hero). Two video files (`kyrin-journey.mp4`, `kyrin-journey-mobile.mp4`) with matching poster PNGs.
 
 **Rules the code already enforces:**
 

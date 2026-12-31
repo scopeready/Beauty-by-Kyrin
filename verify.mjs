@@ -88,7 +88,7 @@ for (const [route, html] of files) {
     const graph = data['@graph'] || [data];
     check(graph.some(node => node['@type'] === 'HairSalon'), `${route}: missing HairSalon entity`);
     check(graph.some(node => node['@type'] === 'WebSite'), `${route}: missing WebSite entity`);
-    check(graph.some(node => node['@type'] === 'Person' && node.image === `${manifest.origin}/assets/kyrin-cutout-v2.webp`), `${route}: Person schema does not use Kyrin’s updated portrait`);
+    check(graph.some(node => node['@type'] === 'Person' && node.image === `${manifest.origin}/assets/kyrin-portrait-v3.webp`), `${route}: Person schema does not use Kyrin’s updated portrait`);
     check(graph.filter(node => node['@type'] === 'HairSalon').every(node => node['@id'] === `${manifest.origin}/#business`), `${route}: inconsistent business entity ID`);
     if (route !== '/' && route !== '/404') check(graph.some(node => node['@type'] === 'BreadcrumbList'), `${route}: missing breadcrumbs`);
     const structuredUrls = [];
@@ -208,7 +208,7 @@ for (const route of ['/','/about']) {
   check(!html.includes('/assets/kyrin-portrait.webp'), `${route}: old portrait remains in generated output`);
   check(tags(html,'img').some(image => image.attr.src === site.portrait.src && image.attr.alt === site.portrait.alt && Number(image.attr.width) === site.portrait.width && Number(image.attr.height) === site.portrait.height), `${route}: updated visible portrait or its dimensions are missing`);
 }
-check(site.portrait.src === '/assets/kyrin-cutout-v2.webp', 'Portrait config points to the old photograph');
+check(site.portrait.src === '/assets/kyrin-portrait-v3.webp', 'Portrait config points to the old photograph');
 try {const actual = await webpSize(site.portrait.src);check(actual.width === site.portrait.width && actual.height === site.portrait.height,'Portrait config dimensions differ from its actual image');} catch (error) {check(false,error.message);}
 
 const bookingForm = tags(bookingHtml,'form').find(form => 'data-look-options' in form.attr);

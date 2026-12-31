@@ -102,7 +102,7 @@ export const site = {
   formEndpoint: '/api/book',
 
   portrait: {
-    src: '/assets/kyrin-cutout-v2.webp',
+    src: '/assets/kyrin-portrait-v3.webp',
     alt: 'Kyrin Weidauer, hair stylist at Beauty by Kyrin in Las Vegas',
     width: 1200,
     height: 1549,

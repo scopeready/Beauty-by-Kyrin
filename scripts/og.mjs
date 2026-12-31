@@ -19,7 +19,7 @@ export const CARDS = [
   { name: 'home',      eyebrow: 'Las Vegas hair stylist', title: 'Color, cuts', accent: 'and extensions.',        photo: 'highlights-blonde-waves' },
   { name: 'services',  eyebrow: 'Hair services',          title: 'Balayage, color,',    accent: 'cuts and extensions.',   photo: 'color-brunette-bob' },
   { name: 'portfolio', eyebrow: 'The portfolio',          title: 'Recent work',         accent: 'by Kyrin.',          photo: 'color-burgundy' },
-  { name: 'about',     eyebrow: 'The person behind the chair', title: 'Hi, I’m Kyrin.', accent: 'Las Vegas hair stylist.',     photo: 'kyrin-cutout-v2' },
+  { name: 'about',     eyebrow: 'The person behind the chair', title: 'Hi, I’m Kyrin.', accent: 'Las Vegas hair stylist.',     photo: 'kyrin-portrait-v3' },
   { name: 'journal',   eyebrow: 'The hair journal',       title: 'Hair guides',         accent: 'from a working stylist.', photo: 'photo-04' },
   { name: 'book',      eyebrow: 'Request an appointment', title: 'Request a time',      accent: 'with Kyrin.',           photo: 'extensions-blonde' },
 ];
