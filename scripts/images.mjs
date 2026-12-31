@@ -30,7 +30,9 @@ from PIL import Image
 src, out_dir, widths = sys.argv[1], sys.argv[2], [int(w) for w in sys.argv[3].split(',')]
 base = os.path.splitext(os.path.basename(src))[0]
 im = Image.open(src)
-im = im.convert('RGB') if im.mode not in ('RGB', 'L') else im
+# Keep transparency (Kyrin's cut-out portrait); flatten anything else.
+has_alpha = im.mode in ('RGBA', 'LA') or (im.mode == 'P' and 'transparency' in im.info)
+im = im.convert('RGBA') if has_alpha else (im.convert('RGB') if im.mode not in ('RGB', 'L') else im)
 made = []
 for w in widths:
     if w > im.width:          # never upscale

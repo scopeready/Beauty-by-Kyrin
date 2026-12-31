@@ -105,7 +105,7 @@ export const site = {
     src: '/assets/kyrin-cutout-v2.webp',
     alt: 'Kyrin Weidauer, hair stylist at Beauty by Kyrin in Las Vegas',
     width: 1200,
-    height: 1104,
+    height: 1549,
   },
 };
 
